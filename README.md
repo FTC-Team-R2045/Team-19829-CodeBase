@@ -2,7 +2,7 @@
 
 ### Engineering • Programming • Innovation
 
-\<p align="center">   \<strong>Official software development repository of [YOUR TEAM NAME]\</strong>   \<br/>   Building, testing, and refining the next generation of robotics. \</p>
+<p align="center">   <strong>Official software development repository of [YOUR TEAM NAME]</strong>   <br/>   Building, testing, and refining the next generation of robotics. </p>
 
 ---
 
