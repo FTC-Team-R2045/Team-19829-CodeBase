@@ -43,8 +43,14 @@
 ---
 
 
-# **About the Repository**
+# **Overview**
 
 **Welcome to the official codebase of FTC Team 1829**
 
-This repository serves as our centralized development environment, where team members collaborate on robot programming, subsystem development, autonomous routines, and software improvements.
+Welcome to the official R2045 FTC Codebase, a centralized repository containing the software projects developed by FIRST Tech Challenge Team 19829 across competition seasons.
+
+This repository serves as both a development workspace and a technical reference for current and future programmers.
+
+Our objective is to maintain an organized, understandable, and reproducible codebase that allows team members to study previous implementations, develop new robot functionalities, and build upon existing engineering knowledge.
+
+# **Repository Contents**
