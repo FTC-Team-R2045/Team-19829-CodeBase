@@ -42,9 +42,6 @@
 
 ---
 
-
-# **Overview**
-
 **Welcome to the official codebase of FTC Team 1829**
 
 A centralized repository containing the software projects developed by FIRST Tech Challenge Team 19829 across competition seasons.
