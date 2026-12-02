@@ -44,4 +44,14 @@
 
 > Our objective is to maintain an organized, understandable, and reproducible codebase that allows team members to study previous implementations, develop new robot functionalities, and build upon existing engineering knowledge.
 
-# **Repository Contents**
+**Technology Stack**
+
+The following technologies form the foundation of our FTC software development.
+
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
+
+  <img src="https://img.shields.io/badge/FTC_SDK-0066CC?style=for-the-badge&logo=first&logoColor=white" alt="FTC SDK">
