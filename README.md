@@ -11,14 +11,14 @@
 <!-- REPOSITORY STATISTICS -->
 
 <p align="center">
-  <img src=https://img.shields.io/badge/any_text-you_like-blue alt="GitHub Stars">
+  <img src="https://img.shields.io/github/stars/GluePopper/Team_19829_Repository?color=blue" alt="GitHub Stars">
 
-  <img src="https://img.shields.io/github/forks/GluePopper/Team_19829_Repository?style=for-the-badge&logo=git&label=Forks" alt="GitHub Forks">
+  <img src="https://img.shields.io/github/forks/GluePopper/Team_19829_Repository?color=blue" alt="GitHub Forks">
 
-  <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?style=for-the-badge&logo=github&label=Contributors" alt="Contributors">
+  <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?color=blue" alt="Contributors">
 
-  <img src="https://img.shields.io/github/issues/GluePopper/Team_19829_Repository?style=for-the-badge&logo=github&label=Issues" alt="Open Issues">
+  <img src="https://img.shields.io/github/issues/GluePopper/Team_19829_Repository?color=blue" alt="Open Issues">
 
-  <img src="https://img.shields.io/github/issues-pr/GluePopper/Team_19829_Repository?style=for-the-badge&logo=github&label=Pull%20Requests" alt="Pull Requests">
+  <img src="https://img.shields.io/github/issues-pr/GluePopper/Team_19829_Repository?color=blue" alt="Pull Requests">
 
 </p>
