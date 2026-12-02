@@ -2,7 +2,7 @@
 
 <p align="center">   
   <a href="https://github.com/GluePopper/Team_19829_Repository">     
-    <img src="images/R2045_logo.png" alt="R2045 Team Logo" width="150">   
+    <img src="img/R2045_logo.png" alt="R2045 Team Logo" width="150">   
   </a> 
 </p>
 
