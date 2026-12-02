@@ -16,15 +16,15 @@
   </a>
 
   <a href="https://github.com/GluePopper/Team_19829_Repository/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?color=red" alt="Contributors">
+    <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="Contributors">
   </a>
 
   <a href="https://github.com/GluePopper/Team_19829_Repository/issues">
-    <img src="https://img.shields.io/github/issues/GluePopper/Team_19829_Repository?color=red" alt="Open Issues">
+    <img src="https://img.shields.io/github/issues/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="Open Issues">
   </a>
 
   <a href="https://github.com/GluePopper/Team_19829_Repository/pulls">
-    <img src="https://img.shields.io/github/issues-pr/GluePopper/Team_19829_Repository?color=red" alt="Pull Requests">
+    <img src="https://img.shields.io/github/issues-pr/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="Pull Requests">
   </a>
 </p>
 
