@@ -55,3 +55,5 @@ The following technologies form the foundation of our FTC software development.
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
 
   <img src="https://img.shields.io/badge/FTC_SDK-0066CC?style=for-the-badge&logo=first&logoColor=white" alt="FTC SDK">
+
+   <img src="https://img.shields.io/badge/Road_Runner-512DA8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Road Runner">
