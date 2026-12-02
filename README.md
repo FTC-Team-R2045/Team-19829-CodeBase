@@ -41,4 +41,7 @@
   
 </p>
 
+# **About the Repository**
 
+**Welcome to the official codebase of FTC Team 1829**
+This repository serves as our centralized development environment, where team members collaborate on robot programming, subsystem development, autonomous routines, and software improvements.
