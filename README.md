@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/GluePopper/Team_19829_Repository/forks">
-    <img src="https://img.shields.io/github/forks/GluePopper/Team_19829_Repository?style=flat&color=red" alt="GitHub Forks">
+    <img src="https://img.shields.io/github/forks/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="GitHub Forks">
   </a>
 
   <a href="https://github.com/GluePopper/Team_19829_Repository/graphs/contributors">
