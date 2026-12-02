@@ -38,10 +38,13 @@
   <a href="https://www.instagram.com/teamr2045">
     <img src="https://img.shields.io/badge/FOLLOW US%20US-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Follow Us">
   </a>
-  
 </p>
+
+---
+
 
 # **About the Repository**
 
 **Welcome to the official codebase of FTC Team 1829**
+
 This repository serves as our centralized development environment, where team members collaborate on robot programming, subsystem development, autonomous routines, and software improvements.
