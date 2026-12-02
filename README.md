@@ -47,7 +47,7 @@
 
 **Welcome to the official codebase of FTC Team 1829**
 
-Welcome to the official R2045 FTC Codebase, a centralized repository containing the software projects developed by FIRST Tech Challenge Team 19829 across competition seasons.
+A centralized repository containing the software projects developed by FIRST Tech Challenge Team 19829 across competition seasons.
 
 This repository serves as both a development workspace and a technical reference for current and future programmers.
 
