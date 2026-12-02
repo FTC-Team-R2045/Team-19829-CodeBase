@@ -11,7 +11,8 @@
     FIRST Tech Challenge Team 19829
     <br />
     <br />
-    <a href="https://github.com/tumbalcain/R2045_FTC_Team_19829_Repository"><strong>Explore the docs »</strong></a>
+    <a href="https://github.com/GluePopper/R2045-Codebase.git">
+      <strong>Explore the docs »</strong></a>
     <br />
   
   <!-- INSERT INSTAGRAM, WEBSITE, AND SPONSOR PROPOSAL LINK -->
