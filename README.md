@@ -46,8 +46,6 @@
 
 **Technology Stack**
 
-The following technologies form the foundation of our FTC software development.
-
 <p align="center">
 
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
@@ -57,3 +55,14 @@ The following technologies form the foundation of our FTC software development.
   <img src="https://img.shields.io/badge/FTC_SDK-0066CC?style=flat&logo=first&logoColor=white" alt="FTC SDK">
 
    <img src="https://img.shields.io/badge/Road_Runner-512DA8?style=flat&logo=googlegemini&logoColor=white" alt="Road Runner">
+
+| Technology         | Purpose                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| **Java**           | Primary programming language for robot control                         |
+| **Android Studio** | Development environment for FTC applications                           |
+| **FTC SDK**        | Framework for robot hardware and software integration                  |
+| **Road Runner**    | Motion profiling, trajectory generation, and autonomous path following |
+| **Gradle**         | Build automation and dependency management                             |
+| **Git**            | Version control and collaboration                                      |
+| **GitHub**         | Source code hosting and project documentation                          |
+
