@@ -6,6 +6,19 @@
   </a> 
 </p>
 
-<h3 align="center">R2045 Repository</h3>
+<h3 align="center">R2045 #19829</h3>
 
+<!-- REPOSITORY STATISTICS -->
 
+<p align="center">
+  <img src="https://img.shields.io/github/stars/GluePopper/Team_19829_Repository?  style=for-the-badge&logo=github&label=Stars" alt="Stars">
+
+  <img src="https://img.shields.io/github/forks/GluePopper/Team_19829_Repository?style=for-the-badge&logo=git&label=Forks" alt="Forks">
+
+  <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?style=for-the-badge&logo=github&label=Contributors" alt="Contributors">
+
+  <img src="https://img.shields.io/github/issues/GluePopper/Team_19829_Repository?style=for-the-badge&logo=github&label=Issues" alt="Issues">
+
+  <img src="https://img.shields.io/github/issues-pr/GluePopper/Team_19829_Repository?style=for-the-badge&logo=github&label=Pull%20Requests" alt="Pull Requests">
+
+</p>
