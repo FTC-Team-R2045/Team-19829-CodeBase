@@ -1,7 +1,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/tumbalcain/R2045_FTC_Team_19829_Repository">
+  <a href="https://github.com/GluePopper/R2045-Codebase.git">
     <img src="images/R2045_logo.png" alt="Logo" width="80" height="80">
   </a>
 
