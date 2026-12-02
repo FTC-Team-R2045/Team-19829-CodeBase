@@ -32,15 +32,12 @@
 <p align="center">
 
   <a href="mailto:r2045.team19829@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail">
+    <img src="https://img.shields.io/badge/CONTACT%20US-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Us">
   </a>
 
   <a href="https://www.instagram.com/teamr2045">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram">
+    <img src="https://img.shields.io/badge/FOLLOW US%20US-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Follow Us">
   </a>
-
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white">
-
   
 </p>
 
