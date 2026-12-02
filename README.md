@@ -44,7 +44,9 @@
 
 > Our objective is to maintain an organized, understandable, and reproducible codebase that allows team members to study previous implementations, develop new robot functionalities, and build upon existing engineering knowledge.
 
-#**Technology Stack**
+---
+
+# **Technology Stack**
 
 <p align="center">
 
