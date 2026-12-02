@@ -40,8 +40,8 @@
 
 >  A centralized repository containing the software projects developed by FIRST Tech Challenge Team 19829 across competition seasons.
 
-This repository serves as both a development workspace and a technical reference for current and future programmers.
+> This repository serves as both a development workspace and a technical reference for current and future programmers.
 
-Our objective is to maintain an organized, understandable, and reproducible codebase that allows team members to study previous implementations, develop new robot functionalities, and build upon existing engineering knowledge.
+> Our objective is to maintain an organized, understandable, and reproducible codebase that allows team members to study previous implementations, develop new robot functionalities, and build upon existing engineering knowledge.
 
 # **Repository Contents**
