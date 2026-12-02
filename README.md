@@ -51,25 +51,25 @@
 <p align="center">
 
   <a href="https://ftc-docs.firstinspires.org/en/latest/programming_resources/android_studio_java/Android-Studio-Tutorial.html">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
-  </a>
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"></a>
 
   <a href="https://developer.android.com/studio">
-    <img src="https://img.shields.io/badge/Android_Studio-34A853?style=flat&logo=android&logoColor=white" alt="Android Studio">
-  </a>
+    <img src="https://img.shields.io/badge/Android_Studio-34A853?style=flat&logo=android&logoColor=white" alt="Android Studio"></a>
 
   <a href="https://github.com/FIRST-Tech-Challenge/FtcRobotController">
-    <img src="https://img.shields.io/badge/FTC_SDK-0066CC?style=flat&logo=first&logoColor=white" alt="FTC SDK">
-  </a>
+    <img src="https://img.shields.io/badge/FTC_SDK-0066CC?style=flat&logo=first&logoColor=white" alt="FTC SDK"></a>
 
   <a href="https://rr.brott.dev/docs/v1-0/installation/">
-    <img src="https://img.shields.io/badge/Road_Runner-512DA8?style=flat&logo=googlegemini&logoColor=white" alt="Road Runner">
-  </a>
+    <img src="https://img.shields.io/badge/Road_Runner-512DA8?style=flat&logo=googlegemini&logoColor=white" alt="Road Runner"></a>
 
-| Technology         | Purpose                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| **Java**           | Primary programming language for robot control                         |
-| **Android Studio** | IDE                           |
-| **FTC SDK**        | Framework for robot hardware and software integration                  |
-| **Road Runner**    | Motion profiling, trajectory generation, and autonomous path following |
+| Technology | Purpose |
+|---|---|
+| **Java** | Primary programming language for robot control. [Learn more](https://docs.oracle.com/en/java/) |
+| **Android Studio** | Integrated Development Environment (IDE). [Learn more](https://developer.android.com/studio) |
+| **FTC SDK** | Framework for robot hardware and software integration. [Learn more](https://github.com/FIRST-Tech-Challenge/FtcRobotController) |
+| **Road Runner** | Motion profiling, trajectory generation, and autonomous path following. [Learn more](https://rr.brott.dev/) |
+
+---
+
+# **Getting Started**
 
