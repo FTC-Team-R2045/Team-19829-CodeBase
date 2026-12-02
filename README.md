@@ -11,11 +11,10 @@
 <!-- REPOSITORY STATISTICS -->
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/GluePopper/Team_19829_Repository?color=blue" alt="GitHub Stars">
 
   <img src="https://img.shields.io/github/forks/GluePopper/Team_19829_Repository?color=blue" alt="GitHub Forks">
 
-  <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?color=blue" alt="Contributors">
+  <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?color=orange" alt="Contributors">
 
   <img src="https://img.shields.io/github/issues/GluePopper/Team_19829_Repository?color=blue" alt="Open Issues">
 
