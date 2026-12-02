@@ -59,10 +59,7 @@
 | Technology         | Purpose                                                                |
 | ------------------ | ---------------------------------------------------------------------- |
 | **Java**           | Primary programming language for robot control                         |
-| **Android Studio** | Development environment for FTC applications                           |
+| **Android Studio** | IDE                           |
 | **FTC SDK**        | Framework for robot hardware and software integration                  |
 | **Road Runner**    | Motion profiling, trajectory generation, and autonomous path following |
-| **Gradle**         | Build automation and dependency management                             |
-| **Git**            | Version control and collaboration                                      |
-| **GitHub**         | Source code hosting and project documentation                          |
 
