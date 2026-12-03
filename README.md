@@ -80,16 +80,69 @@
 </h3>
 
 > Best for programmers who want to understand and configure their development environment from the ground up.
+
 > This approach starts with the official FTC SDK repository. Road Runner is then integrated manually by adding its dependencies and configuring the required project files.
 
-**Step 1. Clone the FTC SDK Repository**
-1. Clone the repository and install dependencies:
+---
+
+**1. Downloading the Project**
+
+If you are a git user, you can clone the most current version of the repository:
 ```shell
 git clone https://github.com/FIRST-Tech-Challenge/FtcRobotController.git
 ```
+Or, if you prefer, you can use the "Download Zip" button available through the main repository [page](https://github.com/FIRST-Tech-Challenge/FtcRobotController).
 
+---
 
+**2. Installing into an Existing Project**
 
+Open the ```TeamCode``` ```build.gradle``` file and add
+```shell
+repositories {
+   maven {
+      url = 'https://maven.brott.dev/'
+   }
+}
+```
+between the ```android``` and ```dependencies``` blocks. Also put
+```shell
+implementation "com.acmerobotics.roadrunner:ftc:0.1.25"
+implementation "com.acmerobotics.roadrunner:core:1.0.1"
+implementation "com.acmerobotics.roadrunner:actions:1.0.1"
+implementation "com.acmerobotics.dashboard:dashboard:0.5.1"
+```
+---
+
+**3. Run a Gradle sync.**
+
+**4. Download the source code**
+
+Download the quickstart [here](https://github.com/acmerobotics/road-runner-quickstart), by either cloning it with git or downloading it from GitHub.
+
+**5. Transfer the source code**
+
+Navigate to the ```teamcode``` folder (in the project it’s at ```TeamCode/src/main/java/org/firstinspires/ftc/teamcode)``` and copy all of the files there (including the ```messages``` and ```tuning``` folders) to the ```teamcode``` folder of your existing project.
+
+---
+
+<h3>
+  Option 2 — Road Runner Quickstart
+</h3>
+
+> The easiest way to get started with an FTC project that already has Road Runner integrated.
+
+> Instead of configuring the FTC SDK and Road Runner separately, you can use the official [Acme Robotics Road Runner Quickstart](https://github.com/acmerobotics/road-runner-quickstart).
+
+---
+
+**Clone the Quickstart Repository**
+
+Clone it with :
+```shell
+git clone https://github.com/acmerobotics/road-runner-quickstart.git
+```
+As simple as that.
 
 
 
