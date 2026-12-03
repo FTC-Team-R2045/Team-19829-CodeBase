@@ -64,7 +64,7 @@
 
 | Technology | Purpose |
 |---|---|
-| **Java** | Primary programming language for robot control. [Learn more]([https://docs.oracle.com/en/java/](https://ftc-docs.firstinspires.org/en/latest/programming_resources/android_studio_java/Android-Studio-Tutorial.html)) |
+| **Java** | Primary programming language for robot control. [Learn more](https://ftc-docs.firstinspires.org/en/latest/programming_resources/android_studio_java/Android-Studio-Tutorial.html) |
 | **Android Studio** | Integrated Development Environment (IDE). [Install here](https://developer.android.com/studio) |
 | **FTC SDK** | Framework for robot hardware and software integration. [Clone here](https://github.com/FIRST-Tech-Challenge/FtcRobotController) |
 | **Road Runner** | Motion profiling, trajectory generation, and autonomous path following. [Learn more](https://rr.brott.dev/) |
