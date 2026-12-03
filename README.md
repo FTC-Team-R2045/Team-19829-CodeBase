@@ -80,8 +80,7 @@
 </h3>
 
 > Best for programmers who want to understand and configure their development environment from the ground up.
-
-This approach starts with the official FTC SDK repository. Road Runner is then integrated manually by adding its dependencies and configuring the required project files.
+> This approach starts with the official FTC SDK repository. Road Runner is then integrated manually by adding its dependencies and configuring the required project files.
 
 **Step 1. Clone the FTC SDK Repository**
 1. Clone the repository and install dependencies:
