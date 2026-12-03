@@ -76,7 +76,6 @@
 > **Important**: Android Studio, JDK, Gradle, and FTC SDK compatibility can vary between project versions. Always follow the requirements documented for the season you intend to work on.
 
 **Option 1 — Official FTC SDK + Manual Road Runner Setup**
-
 <sub>Best for programmers who want to understand and configure their development environment from the ground up.</sub>
 
 This approach starts with the official FTC SDK repository. Road Runner is then integrated manually by adding its dependencies and configuring the required project files.
