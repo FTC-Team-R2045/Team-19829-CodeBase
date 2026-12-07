@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.code.pipelines;
+package org.firstinspires.ftc.teamcode.code.pipelines; //manually adjust this with your directory
 
 import com.acmerobotics.dashboard.FtcDashboard;
 import com.acmerobotics.dashboard.config.Config;
