@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/CONTACT%20US-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Us"></a>
 
   <a href="https://www.instagram.com/teamr2045">
-  <img src="https://img.shields.io/badge/FOLLOW US%20US-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Follow Us"></a>
+  <img src="https://img.shields.io/badge/FOLLOW US%20-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Follow Us"></a>
 </p>
 
 ---
