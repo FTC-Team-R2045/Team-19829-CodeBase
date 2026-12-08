@@ -1,122 +1,146 @@
-# FTC Dashboard
+<!-- PROJECT LOGO -->
 
-FTC Dashboard provides telemetry and monitoring tools for FTC robots during operation with the following features:
+<p align="center">   
+  <a href="https://github.com/GluePopper/Team_19829_Repository">     
+    <img src="img/R2045_logo.png" alt="R2045 Team Logo" width="80" height="80">   
+  </a> 
+</p>
 
-- Live telemetry with plots and field graphics
-- Live configuration variables
-- Camera streaming
-- Limited op mode controls and gamepad support
-  - Note: Gamepad support is volatile due to unstable browser APIs
-- Custom dashboard layouts
-- Telemetry CSV export
+<h3 align="center">R2045 #19829</h3>
 
-Check out our [online documentation](https://acmerobotics.github.io/ftc-dashboard).
+<!-- REPOSITORY STATISTICS -->
 
-|       Screenshot of custom layout        |          Screenshot with theme           |
-| :--------------------------------------: | :--------------------------------------: |
-| ![](docs/images/readme-screenshot-2.jpg) | ![](docs/images/readme-screenshot-1.jpg) |
+<p align="center">
+  <a href="https://github.com/GluePopper/Team_19829_Repository/forks">
+    <img src="https://img.shields.io/github/forks/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="GitHub Forks"></a>
+  
+  <a href="https://github.com/GluePopper/Team_19829_Repository/graphs/contributors">
+  <img src="https://img.shields.io/github/contributors/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="Contributors"></a>
+  
+  <a href="https://github.com/GluePopper/Team_19829_Repository/issues">
+    <img src="https://img.shields.io/github/issues/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="Open Issues"></a>
+  
+  <a href="https://github.com/GluePopper/Team_19829_Repository/pulls">
+    <img src="https://img.shields.io/github/issues-pr/GluePopper/Team_19829_Repository?style=flat&colorA=222222&colorB=CB3837" alt="Pull Requests"></a>
+</p>
 
-# Installation
+<!-- SOCIAL MEDIA -->
+<p align="center">
 
-## Basic
+  <a href="mailto:r2045.team19829@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT%20US-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Us"></a>
 
-1. Open [`build.dependencies.gradle`](https://github.com/FIRST-Tech-Challenge/FtcRobotController/blob/master/build.dependencies.gradle)
-2. In the `repositories` section, add `maven { url = 'https://maven.brott.dev/' }`
-3. Add the dashboard implementation (see the [GitHub releases page](https://github.com/acmerobotics/ftc-dashboard/releases) for the latest version number):
-    - If you’re using a normal SDK setup, in the `dependencies` section, add the following:
-      ```gradle
-      implementation 'com.acmerobotics.dashboard:dashboard:0.6.0'
-      ```
-    - If you’re using OpenRC or have non-standard SDK dependencies, in the `dependencies` section, add the following:
-      ```gradle
-      implementation('com.acmerobotics.dashboard:dashboard:0.6.0') {
-        exclude group: 'org.firstinspires.ftc'
-      }
-      ```
+  <a href="https://www.instagram.com/teamr2045">
+  <img src="https://img.shields.io/badge/FOLLOW US%20-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Follow Us"></a>
+</p>
 
-# Development
+---
 
-## Installation
+**Welcome to the official codebase of FTC Team 1829**
 
-1. Install Node.js
+>  A centralized repository containing the software projects developed by FIRST Tech Challenge Team 19829 across competition seasons.
 
-   - Note: Node.js 16+ is required for builds to work on M1 MacBooks
-   - Current Node version used in gradle builds can be found in [FtcDashboard/build.gradle](https://github.com/acmerobotics/ftc-dashboard/blob/master/FtcDashboard/build.gradle#L33)
-   - Node version is `18.12.1` as of time of writing
+> This repository serves as both a development workspace and a technical reference for current and future programmers.
 
-2. Install Yarn
+> Our objective is to maintain an organized, understandable, and reproducible codebase that allows team members to study previous implementations, develop new robot functionalities, and build upon existing engineering knowledge.
 
-   - Not explicitly required and provides little advantage over modern `npm` (as of the time of writing)
-   - Further instructions will however reference `yarn` over `npm` for historical reasons
+---
 
-3. Browser FTC Dashboard client is located in `client`
+## Technology Stack
 
-4. Run `yarn` (alternatively `npm install`) to install dependencies
+<p align="center">
 
-   - This only need be done once
+  <a href="https://ftc-docs.firstinspires.org/en/latest/programming_resources/android_studio_java/Android-Studio-Tutorial.html">
+    <img src="https://img.shields.io/badge/-Java-gray?style=flat-square&logo=openjdk&logoColor=white&labelColor=ED8B00" alt="Java"></a>
 
-5. Optionally, specify the server IP address through the environment variable `VITE_REACT_APP_HOST`
+  <a href="https://developer.android.com/studio">
+    <img src="https://img.shields.io/badge/-Android%20Studio-gray?style=flat-square&logo=android&logoColor=white&labelColor=34A853" alt="Android Studio"></a>
 
-   - Details on Vite's environment variables can be found [here](https://vitejs.dev/guide/env-and-mode.html)
+  <a href="https://github.com/FIRST-Tech-Challenge/FtcRobotController">
+    <img src="https://img.shields.io/badge/-FTC%20SDK-gray?style=flat-square&logo=first&logoColor=white&labelColor=0066CC" alt="FTC SDK"></a>
 
-   - Default IPs:
-     - Android Phone: `192.168.49.1`
-     - Control Hub: `192.168.43.1`
+  <a href="https://rr.brott.dev/docs/v1-0/installation/">
+    <img src="https://img.shields.io/badge/-Road%20Runner-gray?style=flat-square&logo=googlegemini&logoColor=white&labelColor=512DA8" alt="Road Runner"></a>
+</p>
 
-6. Run `yarn dev` (alternatively `npm run dev`) to start the development server
+| Technology | Purpose |
+|---|---|
+| **Java** | Primary programming language for robot control. [Learn more](https://ftc-docs.firstinspires.org/en/latest/programming_resources/android_studio_java/Android-Studio-Tutorial.html) |
+| **Android Studio** | Integrated Development Environment (IDE). [Install here](https://developer.android.com/studio) |
+| **FTC SDK** | Framework for robot hardware and software integration. [Clone here](https://github.com/FIRST-Tech-Challenge/FtcRobotController) |
+| **Road Runner** | Motion profiling, trajectory generation, and autonomous path following. [Learn more](https://rr.brott.dev/) |
 
-   - This will start a development server on [`http://localhost:3000`](http://localhost:3000) by default
-   - Navigate to this address in your browser to view the dashboard client
-   - The development server will automatically reload when changes are made to the source code
+---
 
-## Mock server
+## Getting Started
 
-To test without an FTC app, run the mock server located at `DashboardCore/src/test/java/com/acmerobotics/dashboard/TestServer.java`.
+> **Important**: Android Studio, JDK, Gradle, and FTC SDK compatibility can vary between project versions. Always follow the requirements documented for the season you intend to work on.
 
-- Mock server is a simple Java server hosting mock FTC op modes
-- A test sample op mode can be found at [`TestSineWaveOpMode.java`](https://github.com/acmerobotics/ftc-dashboard/blob/master/DashboardCore/src/test/java/com/acmerobotics/dashboard/TestSineWaveOpMode.java)
-- Test op modes are registered in [`TestOpModeManager.java`](https://github.com/acmerobotics/ftc-dashboard/blob/8ac8b29257dede5f4a13c440fe6756efc270cbb8/DashboardCore/src/test/java/com/acmerobotics/dashboard/testopmode/TestOpModeManager.java#L10)
+<h3>
+  Option 1 — Official FTC SDK + Manual Road Runner Setup
+</h3>
 
-# Basic Architecture
+> Best for programmers who want to understand and configure their development environment from the ground up.
 
-## Java Server
+> This approach starts with the official FTC SDK repository. Road Runner is then integrated manually by adding its dependencies and configuring the required project files.
 
-Dashboard's server is split into two packages, `DashboardCore` and `FtcDashboard`
+---
 
-- [Dashboard Core](https://github.com/acmerobotics/ftc-dashboard/tree/master/DashboardCore/src/main/java/com/acmerobotics/dashboard)
-  - A standalone library that can be used to create a dashboard server for any Java application
-- [FtcDashboard](https://github.com/acmerobotics/ftc-dashboard/tree/master/FtcDashboard/src/main/java/com/acmerobotics/dashboard)
-  - A wrapper around `DashboardCore` that provides relevant tooling and hooks for FTC teams
-  - Contains the API FTC teams will access and manipulate through their own code
-  - This package also contains the browser client source
+**1. Downloading the Project**
 
-## Browser Client
+If you are a git user, you can clone the most current version of the repository:
+```shell
+git clone https://github.com/FIRST-Tech-Challenge/FtcRobotController.git
+```
+Or, if you prefer, you can use the "Download Zip" button available through the main repository [page](https://github.com/FIRST-Tech-Challenge/FtcRobotController).
 
-Primary interface as a web-client acessible to the end-user through a web browser
+---
 
-- Located in [`client`](https://github.com/acmerobotics/ftc-dashboard/tree/master/client)
-- Installation and run instructions mentioned above
-- TypeScript + React application
-- Vite for builds
-- Web Socket connection to the dashboard server
+**2. Installing into an Existing Project**
 
-### Relevant files
+Open the ```TeamCode``` ```build.gradle``` file and add
+```shell
+repositories {
+   maven {
+      url = 'https://maven.brott.dev/'
+   }
+}
+```
+between the ```android``` and ```dependencies``` blocks. Also put
+```shell
+implementation "com.acmerobotics.roadrunner:ftc:0.1.25"
+implementation "com.acmerobotics.roadrunner:core:1.0.1"
+implementation "com.acmerobotics.roadrunner:actions:1.0.1"
+implementation "com.acmerobotics.dashboard:dashboard:0.5.1"
+```
+---
 
-- [Dashboard.tsx](https://github.com/acmerobotics/ftc-dashboard/blob/master/client/src/components/Dashboard/Dashboard.tsx)
-  - Primary functional entrypoint
-- [LayoutPreset.tsx](https://github.com/acmerobotics/ftc-dashboard/blob/master/client/src/enums/LayoutPreset.tsx)
-  - Contains preset layouts
-- [`views/`](https://github.com/acmerobotics/ftc-dashboard/tree/master/client/src/components/views)
-  - Contains the various views that can be displayed on the dashboard
-    - Graphs
-    - Telemetry
-    - Gamepad
-    - etc
-- [`store/`](https://github.com/acmerobotics/ftc-dashboard/tree/master/client/src/store)
-  - Contains shared state management logic
-    - Web Socket connection
-    - Gamepad state management
-    - Storage middleware
-    - etc
-- Views subscribe to websocket updates via the Redux store
-  - Basic example can be found in the [`TelemetryView`](https://github.com/acmerobotics/ftc-dashboard/blob/8ac8b29257dede5f4a13c440fe6756efc270cbb8/FtcDashboard/dash/src/components/views/TelemetryView.tsx#L21) component
+**3. Run a Gradle sync.**
+
+**4. Download the source code**
+
+Download the quickstart [here](https://github.com/acmerobotics/road-runner-quickstart), by either cloning it with git or downloading it from GitHub.
+
+**5. Transfer the source code**
+
+Navigate to the ```teamcode``` folder (in the project it’s at ```TeamCode/src/main/java/org/firstinspires/ftc/teamcode)``` and copy all of the files there (including the ```messages``` and ```tuning``` folders) to the ```teamcode``` folder of your existing project.
+
+---
+
+<h3>
+  Option 2 — Road Runner Quickstart
+</h3>
+
+> The easiest way to get started with an FTC project that already has Road Runner integrated.
+
+> Instead of configuring the FTC SDK and Road Runner separately, you can use the official [Acme Robotics Road Runner Quickstart](https://github.com/acmerobotics/road-runner-quickstart).
+
+---
+
+**Clone the Quickstart Repository**
+
+Clone it with :
+```shell
+git clone https://github.com/acmerobotics/road-runner-quickstart.git
+```
+As simple as that.
