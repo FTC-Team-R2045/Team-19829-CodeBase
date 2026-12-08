@@ -28,3 +28,9 @@ dependencies {
     implementation fileTree(dir: '../libs', include: ['*.aar', '*.jar'])
 
 }
+
+repositories {
+   maven {
+      url = 'https://maven.brott.dev/'
+   }
+}
